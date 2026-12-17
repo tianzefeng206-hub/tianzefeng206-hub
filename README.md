@@ -1,16 +1,21 @@
-## Hi there 👋
+### Oscar · AI Undergraduate @ Universiti Malaya
 
-<!--
-**tianzefeng206-hub/tianzefeng206-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Bachelor of Computer Science (Artificial Intelligence), Fall 2026 intake · Kuala Lumpur, Malaysia
 
-Here are some ideas to get you started:
+**Currently**
+- Building foundations in Java and Python programming
+- Developing projects with AI-assisted workflows, from idea to working product
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Featured Project**
+
+**[U&M – UM Campus Compass](https://github.com/tianzefeng206-hub/UandM-Hackathon-Project)** · Java Swing · FOP Hackathon 2026  
+A campus assistant for FSKTM students: class calendar with clash detection, Student Pass renewal guide, bilingual campus map with walking routes, and an AI assistant grounded in the user's own data.  
+Designed and built solo, using AI-assisted development.
+
+**Tech**
+
+Java · Python · Jupyter · Git
+
+**Contact**
+
+Open to internships and collaboration. Reach me via GitHub.
